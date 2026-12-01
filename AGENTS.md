@@ -1,6 +1,6 @@
 # Project guidance
 
-This is the `automate-clickup` repository. The implementation task has not been specified yet; do not assume a language, framework, ClickUp API flow, or deployment target.
+This repository implements a local Python ClickUp to TechTime RPA agent. ClickUp is read-only. The TechTime desktop controls are unverified and must fail closed until observed in an authorized test account.
 
 Use the installed [ECC Codex plugin](https://github.com/affaan-m/ECC) where its planning, implementation, review, and verification guidance is relevant. Keep project decisions and commands documented here or in the README as they become concrete.
 
